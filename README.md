@@ -1,6 +1,12 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=160&section=header&animation=fadeIn" width="100%" alt="Animated wave header" />
+</p>
+
 # Hi 👋, I'm Divya Lokwani
 
-### AI/ML Enthusiast | Problem Solver | Aspiring AI Engineer
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=AI%2FML+Enthusiast;Problem+Solver;Aspiring+AI+Engineer;Building+with+RAG+and+Gemini+API" alt="Typing animation of my roles" />
+</p>
 
 ## 🚀 About Me
 
@@ -64,3 +70,7 @@
 - Combining AI skills with cloud (AWS basics)
 - Building practical, real-world AI projects
 - Continuously improving through hands-on learning
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="Wave footer" />
+</p>
