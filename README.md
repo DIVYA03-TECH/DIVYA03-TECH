@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=160&section=header&animation=fadeIn" width="100%" alt="Animated wave header" />
 </p>
 
-# Hi 👋, I'm Divya Lokwani
+<h1 align="center">Hi 👋, I'm Divya Lokwani</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=AI%2FML+Enthusiast;Problem+Solver;Aspiring+AI+Engineer;Building+with+RAG+and+Gemini+API" alt="Typing animation of my roles" />
